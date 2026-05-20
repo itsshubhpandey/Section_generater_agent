@@ -1,0 +1,27 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	load_document(load_document)
+	chunk_sections(chunk_sections)
+	generate_embeddings(generate_embeddings)
+	store_qdrant(store_qdrant)
+	rewrite_constitution(rewrite_constitution)
+	specification_llm(specification_llm)
+	section_llm(section_llm)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> load_document;
+	chunk_sections --> generate_embeddings;
+	generate_embeddings --> store_qdrant;
+	load_document --> chunk_sections;
+	load_document --> rewrite_constitution;
+	rewrite_constitution --> specification_llm;
+	specification_llm --> section_llm;
+	section_llm --> __end__;
+	store_qdrant --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

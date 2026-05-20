@@ -1,0 +1,72 @@
+# LangChain + LangGraph
+langchain
+langgraph
+langchain-core
+langchain-community
+
+# LLM Providers
+langchain-openai
+langchain-groq
+langchain-mistralai
+
+# Environment Variables
+python-dotenv
+
+# Data Validation
+pydantic
+
+# API
+fastapi
+uvicorn
+
+# Document Processing
+unstructured
+pypdf
+python-docx
+
+pytesseract
+pdf2image
+Pillow
+
+camelot-py
+tabula-py
+
+opencv-python
+
+pandas
+
+beautifulsoup4
+lxml
+
+# Vector DB / RAG
+qdrant-client
+
+# Embeddings
+sentence-transformers
+
+# Tokenizer
+tiktoken
+
+# Logging & Utilities
+loguru
+
+# HTTP Requests
+requests
+
+# Data Handling
+pandas
+
+# JSON Repair
+json-repair
+
+# Retry Handling
+tenacity
+
+# Optional XML Parsing
+lxml
+
+# Optional Markdown Support
+markdown
+
+# Optional Async File Handling
+aiofiles
